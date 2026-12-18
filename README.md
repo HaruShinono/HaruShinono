@@ -15,7 +15,7 @@
 - 🧪 Security Researcher focusing on: Web Security, Vulnerability Analysis/Scanning, DFIR & System Monitor  
 - 🔧 Developer: Python, C/C++, Bash, C#, Unity, Raspberry Pi/Arduino  
 - 🎮 Game Modder & Reverse Engineering enthusiast  
-- 🧩 Passionate about CTFs, offensive security, building security tools, reverse engineering & game modding
+- 🧩 Passionate about CTFs, defensive security, building security tools, reverse engineering & game modding
 
 ### 🚀 Featured Projects
 - 🔎 **Filin-Web Vulnerability Scanner** – Automated recon, XSS/SQLi detection, DOM analysis, form submission, scoring system.
